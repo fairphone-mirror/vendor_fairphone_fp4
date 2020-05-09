@@ -22,3 +22,6 @@ PRODUCT_COPY_FILES += \
 	vendor/fairphone/media/ringtones/Sunbeam.mp3:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/Sunbeam.mp3
 
 PRODUCT_PROPERTY_OVERRIDES += ro.config.ringtone=Sunbeam.mp3
+
+PRODUCT_PACKAGES += \
+    WallpaperPicker
