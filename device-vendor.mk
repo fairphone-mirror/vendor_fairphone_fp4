@@ -13,6 +13,10 @@
 # limitations under the License.
 #
 
+DEVICE_PACKAGE_OVERLAYS += \
+    vendor/fairphone/fp4/overlay
+
+
 # Ringtones
 PRODUCT_COPY_FILES += \
 	vendor/fairphone/media/ringtones/Sunbeam.mp3:$(TARGET_COPY_OUT_PRODUCT)/media/audio/ringtones/Sunbeam.mp3
