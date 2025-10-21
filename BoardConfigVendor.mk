@@ -1,0 +1,1 @@
+-include $(QCPATH)/common/lito/BoardConfigVendor.mk
