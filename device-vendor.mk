@@ -10,4 +10,6 @@ PRODUCT_PACKAGES += \
     libwvdrmengine \
     libwvhidl \
     android.hardware.drm@1.3-service.widevine
+
+TARGET_ENABLE_MEDIADRM_64 := true
 endif
